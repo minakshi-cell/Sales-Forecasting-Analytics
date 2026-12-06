@@ -1,0 +1,36 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.pytest_cache/
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Dataset files - obtain separately
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Local authentication and secrets
+.auth/
+dashboard/.auth/
+.streamlit/secrets.toml
+.env
+.env.*
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local backup scripts
+dashboard/app_before_*.py
+
+# Derived CSV outputs
+outputs/*.csv
