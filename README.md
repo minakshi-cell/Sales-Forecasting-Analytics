@@ -210,3 +210,26 @@ This project demonstrates practical skills in data analytics, data preprocessing
 **Project Category:** Data Analytics & Time-Series Forecasting
 
 **Internship:** Codec Technologies
+
+## 14. Dashboard Screenshots
+
+### Login Page
+![Login Page](reports/screenshots/01_login_page.png)
+
+### Executive Overview
+![Executive Overview](reports/screenshots/02_executive_overview.png)
+
+### Sales Performance
+![Sales Performance](reports/screenshots/03_sales_performance.png)
+
+### Forecast Analysis
+![Forecast Analysis](reports/screenshots/04_forecast_analysis.png)
+
+### Model Evaluation
+![Model Evaluation](reports/screenshots/05_model_evaluation.png)
+
+### Business Insights
+![Business Insights](reports/screenshots/06_business_insights.png)
+
+### Data and Security
+![Data and Security](reports/screenshots/07_data_and_security.png)
